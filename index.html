@@ -1047,6 +1047,44 @@ body.lite #world .bgi.on{animation:none}
 .gnn{display:grid;justify-items:center;gap:2px;padding:8px 10px;min-width:110px;border-radius:10px;border:1px solid var(--line);background:rgba(30,22,16,.9);font-size:12px}
 .gnn.f{border-color:#f48fb1}.gnn.m{border-color:#64b5f6}.gnn.ghost{opacity:.5}
 .gnn img,.gnn .dq{width:40px;height:40px;border-radius:50%;padding:2px;background:radial-gradient(circle at 40% 35%,#fff6e6,#e9cfa6 70%,#b98d5a)}.gnn small{color:var(--soft)}
+.gthelp{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--soft);margin-bottom:12px}.gthelp b{color:var(--ga,#ffb74d)}
+.gthelp .lg{display:flex;align-items:center;gap:6px}.gthelp .lg i{width:12px;height:12px;border-radius:3px;display:inline-block}.gthelp .lg i.m{background:#64b5f6}.gthelp .lg i.f{background:#f48fb1;margin-left:6px}
+.gtpick{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin-bottom:6px}
+.gtpick button{display:flex;align-items:center;gap:8px;flex:0 0 auto;padding:5px 12px 5px 5px;border-radius:999px;border:1px solid var(--line);background:rgba(30,22,16,.9);color:var(--ink);cursor:pointer;text-align:left;font:inherit}
+.gtpick button[aria-pressed=true]{border-color:var(--ga,#ffb74d);box-shadow:0 0 0 2px rgba(255,183,77,.25),0 0 18px rgba(255,183,77,.2)}
+.gtpick img,.gtpick .dq{width:34px;height:34px;border-radius:50%;background:#f3e0bf}.gtpick span{display:grid;line-height:1.15}.gtpick small{color:var(--soft);font-size:11px}
+.gtwrap{overflow-x:auto;padding:4px 2px 10px}
+.gtheads,.gtgrid{display:grid;grid-template-columns:repeat(3,minmax(150px,250px));column-gap:40px;min-width:520px;justify-content:start}
+.gtheads span{font:600 15px/1 Teko,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);padding:0 0 8px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:10px}
+.gtgrid{height:380px}.gtwrap.two .gtheads span:nth-child(3),.gtwrap.two .gtc3{display:none}.gtwrap.two .gtheads,.gtwrap.two .gtgrid{min-width:0}
+.gtc{display:flex;flex-direction:column;height:100%}.gtc>.gts{flex:1}
+.gtp,.gtp2{flex:1;display:flex;flex-direction:column;position:relative}
+.gts{flex:1;display:flex;align-items:center;position:relative;min-height:0}
+.gtp::before{content:'';position:absolute;left:-20px;top:25%;bottom:25%;border-left:2px solid rgba(255,214,150,.35)}
+.gtp .gts::before{content:'';position:absolute;left:-20px;width:20px;top:50%;border-top:2px solid rgba(255,214,150,.35)}
+.gtn.hasp::after{content:'';position:absolute;right:-21px;width:20px;top:50%;border-top:2px solid rgba(255,214,150,.35)}
+.gtp2.off .gtp::before,.gtp2.off .gts::before{display:none}
+.gtn{position:relative;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto auto;column-gap:8px;align-items:center;width:100%;padding:6px 10px 6px 6px;border-radius:12px;border:1px solid var(--line);border-left:4px solid #8d7b68;background:linear-gradient(180deg,rgba(40,29,21,.96),rgba(20,14,10,.97));color:var(--ink);font:inherit;font-size:12px;text-align:left;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.gtn:not([disabled]):hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.4)}.gtn[disabled]{cursor:default}
+.gtn.m{border-left-color:#64b5f6}.gtn.f{border-left-color:#f48fb1}
+.gtn .gtr{grid-column:1/-1;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.gtn img,.gtn .dq,.gtn .gtq{grid-row:2/4;width:38px;height:38px;border-radius:50%;padding:2px;background:radial-gradient(circle at 40% 35%,#fff6e6,#e9cfa6 70%,#b98d5a)}
+.gtn .gtq{display:grid;place-items:center;font-weight:800;color:#5d4630}
+.gtn b{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.gtn small{color:var(--soft)}
+.gtn .gtm{position:absolute;top:-8px;right:6px;font-style:normal;font-size:11px;font-weight:800;padding:1px 7px;border-radius:999px;background:#5e2b8a;color:#fff;box-shadow:0 0 10px rgba(171,71,188,.6)}
+.gtn.big{padding:10px 12px 10px 8px;box-shadow:0 0 0 1px var(--ga,#ffb74d),0 0 24px rgba(255,183,77,.18)}.gtn.big b{font-size:16px}.gtn.big img,.gtn.big .dq{width:52px;height:52px}
+.gtn.ghost{opacity:.55;border-style:dashed;cursor:default;background:rgba(20,14,10,.6)}
+.gtst{margin-top:8px}.gtt{width:100%;border-collapse:collapse;font-size:13px}
+.gtt th{font-size:11px;color:var(--soft);text-transform:uppercase;letter-spacing:.08em;text-align:left;padding:4px 6px}
+.gtt td{padding:5px 6px;border-top:1px solid rgba(255,255,255,.06);white-space:nowrap}.gtt tr.key td:first-child{font-weight:700}.gtt td:nth-child(n+2):nth-child(-n+4){width:22%}
+.gtb{position:relative;height:20px;border-radius:6px;background:rgba(255,255,255,.05);overflow:hidden}.gtb i{position:absolute;inset:0 auto 0 0;border-radius:6px;opacity:.55}
+.gtb span{position:relative;padding-left:6px;font-weight:700;line-height:20px}.gtb.fa i{background:#64b5f6}.gtb.mo i{background:#f48fb1}.gtb.ch i{background:#ffb74d;opacity:.8}.gtb.ch.mut i{background:#ba68c8}
+.gto{font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;background:rgba(255,255,255,.06)}.gto.fa{color:#90caf9}.gto.mo{color:#f8bbd0}.gto.both{color:#ffe0b2}.gto.mut{color:#e1bee7;background:rgba(171,71,188,.25)}.gto.nd{color:var(--soft)}
+.gtkids{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.gtdemo{position:relative;margin-top:12px;padding:14px;border:1px dashed rgba(255,214,150,.3);border-radius:14px}.gtdl{position:absolute;top:-10px;left:14px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:2px 10px;border-radius:999px;background:#3a2a1c;color:var(--ga,#ffb74d)}
+.gnempty.sm{padding:16px}.gnempty.sm span{font-size:32px}
+.gtsolo>p{color:var(--soft)}
+@media(max-width:560px){.gtgrid{height:400px}.gtheads,.gtgrid{grid-template-columns:repeat(3,150px);column-gap:30px}.gtp::before,.gtp .gts::before{left:-15px}.gtp .gts::before{width:15px}.gtn.hasp::after{right:-16px;width:15px}.gtt td:last-child{display:none}}
 .gnmut{display:flex;flex-wrap:wrap;gap:8px}.gnmut span{display:flex;align-items:center;gap:6px;padding:4px 10px 4px 4px;border-radius:999px;border:1px solid var(--line);font-size:12px}.gnmut img{width:26px;height:26px;border-radius:50%;background:#f3e0bf}
 /* ruta */
 #routeui{margin-bottom:14px}
@@ -2913,7 +2951,7 @@ const gSave=()=>{try{localStorage.setItem('ark-gen',JSON.stringify({sp:GN.sp,pts
 function gVal(sp,k,p){const g=GEN[sp];if(!g)return 0;const m={hp:[0,1],st:[2,3],ox:[4,5],fo:[6,7],we:[8,9]}[k];
  if(m)return Math.round(g[m[0]]*(1+g[m[1]]*p));if(k==='me')return Math.round(100*(1+g[10]*p));return 100}
 const gFmt=(k,v)=>k==='me'||k==='sp'?v+'%':v.toLocaleString('es');
-function gRaw(){const l=DN.doc&&Array.isArray(DN.doc.list)?DN.doc.list:[];return l.filter(x=>x&&typeof x==='object'&&x.stats&&typeof x.stats==='object').map(x=>({id:String(x.id||''),sp:evSp(String(x.species||'')),nm:typeof x.name==='string'&&x.name.trim()?x.name.trim():'',lv:+x.level||0,sx:dSex(x.sex),st:x.stats,mo:x.mother?String(x.mother):null,fa:x.father?String(x.father):null,mu:(+x.mutM||0)+(+x.mutP||0),baby:x.baby===true,ow:dOwn(x.owner)}))}
+function gRaw(){if(window.__gRaw)return window.__gRaw;const l=DN.doc&&Array.isArray(DN.doc.list)?DN.doc.list:[];return l.filter(x=>x&&typeof x==='object'&&x.stats&&typeof x.stats==='object').map(x=>({id:String(x.id||''),sp:evSp(String(x.species||'')),nm:typeof x.name==='string'&&x.name.trim()?x.name.trim():'',lv:+x.level||0,sx:dSex(x.sex),st:x.stats,mo:x.mother?String(x.mother):null,fa:x.father?String(x.father):null,mu:(+x.mutM||0)+(+x.mutP||0),baby:x.baby===true,ow:dOwn(x.owner)}))}
 const gNm=d=>(d.nm||dName(d.sp))+' · nv '+d.lv+(d.sx==='f'?' ♀':d.sx==='m'?' ♂':'');
 function gCalc(){const sp=GN.sp,p=GN.pts,lvl=1+GST.reduce((s,[k])=>s+(+p[k]||0),0),exp=Math.max(1,(lvl-1)/7);
  const mine=gRaw().filter(d=>d.sp===sp),best={};for(const [k] of GST)best[k]=Math.max(0,...mine.map(d=>+d.st[k]||0));
@@ -2932,15 +2970,48 @@ function gPlan(){const all=gRaw(),by={};for(const d of all)(by[d.sp]=by[d.sp]||[
   return`<div class="gnplan"><div class="gnph">${dIco(s)}<div><b>${esc(dName(s))}</b><small>${L.length} dinos · cría perfecta: <em>nivel ${ideal} al nacer</em></small></div></div>
    <table class="gnt"><tbody>${GST.filter(([k])=>k!=='ox'||L.some(d=>d.st.ox)).map(([k,n,ic])=>`<tr class="${GKEY[k]?'key':''}"><td>${ic} ${n}</td><td><b>${+bk[k].st[k]||0}</b> pts</td><td>${esc(gNm(bk[k]))}</td></tr>`).join('')}</tbody></table>
    ${F&&M?`<p class="gnpair">💞 Empezad cruzando <b>${esc(gNm(M))}</b> con <b>${esc(gNm(F))}</b>. Luego quedaos con las crías que saquen los mejores stats.</p>`:`<p class="dnote">Os falta un ${F?'macho':'hembra'} para cruzar.</p>`}</div>`}).join('')}
+function gTreeH(id,by,demo){
+ const role=(d,r)=>r||(d.sx==='f'?'Hembra':d.sx==='m'?'Macho':'');
+ const card=(id,r,big)=>{const d=id&&by[id];
+  if(!d)return`<div class="gtn ghost${big?' big':''}"><span class="gtr">${r||''}</span><span class="gtq">?</span><b>${id?'Fuera de la tribu':'Salvaje'}</b><small>sin datos</small></div>`;
+  const hp=d.mo||d.fa;
+  return`<button class="gtn ${d.sx}${big?' big':''}${hp?' hasp':''}" ${demo?'disabled':`data-gt="${esc(d.id)}"`}><span class="gtr">${r}</span>${dIco(d.sp)}<b>${esc(d.nm||dName(d.sp))}</b><small>${d.sx==='f'?'♀':d.sx==='m'?'♂':''} nv ${d.lv}${d.baby?' · 🍼':''}</small>${d.mu?`<i class="gtm">🧬 ${d.mu}</i>`:''}</button>`};
+ const c=by[id],F=c.fa&&by[c.fa],M=c.mo&&by[c.mo];
+ const gp=(p)=>`<div class="gtp">${p&&(p.mo||p.fa)?`<div class="gts">${card(p.fa,'Abuelo')}</div><div class="gts">${card(p.mo,'Abuela')}</div>`:`<div class="gts"></div><div class="gts"></div>`}</div>`;
+ const g3=(F&&(F.mo||F.fa))||(M&&(M.mo||M.fa));
+ const tree=`<div class="gtwrap${g3?'':' two'}"><div class="gtheads"><span>Cría</span><span>Padres</span><span>Abuelos</span></div><div class="gtgrid">
+  <div class="gtc"><div class="gts">${card(id,c.baby?'Cría':'Hijo',1)}</div></div>
+  <div class="gtc"><div class="gtp"><div class="gts">${card(c.fa,'Padre ♂')}</div><div class="gts">${card(c.mo,'Madre ♀')}</div></div></div>
+  <div class="gtc gtc3"><div class="gtp2 ${F&&(F.mo||F.fa)?'':'off'}">${gp(F)}</div><div class="gtp2 ${M&&(M.mo||M.fa)?'':'off'}">${gp(M)}</div></div>
+ </div></div>`;
+ /* de quién sacó cada stat */
+ const rows=GST.filter(([k])=>k!=='ox'||c.st.ox).map(([k,n,ic])=>{const v=+c.st[k]||0,f=F?+F.st[k]||0:null,m=M?+M.st[k]||0:null;
+  let o,cl;if(f!=null&&m!=null&&v===f&&v===m){o='De los dos';cl='both'}else if(f!=null&&v===f){o='Del padre';cl='fa'}else if(m!=null&&v===m){o='De la madre';cl='mo'}
+  else if(f!=null||m!=null){const mx=Math.max(f??-1,m??-1);if(v>mx){o='🧬 Mutación';cl='mut'}else{o='Distinto';cl='nd'}}else{o='—';cl='nd'}
+  const hi=Math.max(v,f||0,m||0)||1,bar=(x,c2)=>x==null?'<em>—</em>':`<div class="gtb ${c2}"><i style="width:${Math.max(4,x/hi*100)}%"></i><span>${x}</span></div>`;
+  return`<tr class="${GKEY[k]?'key':''}"><td>${ic} ${n}</td><td>${bar(f,'fa')}</td><td>${bar(v,'ch '+cl)}</td><td>${bar(m,'mo')}</td><td><span class="gto ${cl}">${o}</span></td></tr>`}).join('');
+ const stats=`<div class="gtst"><p class="lbl">¿De quién sacó cada stat?</p><table class="gtt"><thead><tr><th></th><th>♂ Padre</th><th>Cría</th><th>♀ Madre</th><th></th></tr></thead><tbody>${rows}</tbody></table>
+  <p class="dnote">En ARK cada stat se hereda entero de uno de los dos padres (55 % el mejor). Si sale más alto que los dos, es una mutación (+2 puntos).</p></div>`;
+ const kids=Object.values(by).filter(d=>d.fa===id||d.mo===id);
+ return tree+stats+(kids.length&&!demo?`<p class="lbl">Sus crías</p><div class="gtkids">${kids.map(d=>card(d.id,'')).join('')}</div>`:'');
+}
 function gTree(){const all=gRaw(),by={};for(const d of all)if(d.id)by[d.id]=d;
- const kids=all.filter(d=>d.mo||d.fa);
- const node=(id,depth)=>{const d=by[id];if(!d)return`<div class="gnn ghost"><b>?</b><small>Fuera de la tribu</small></div>`;
-  const par=depth<3&&(d.mo||d.fa)?`<div class="gnpar">${node(d.fa,depth+1)}${node(d.mo,depth+1)}</div>`:'';
-  return`<div class="gnw"><div class="gnn ${d.sx}">${dIco(d.sp)}<b>${esc(d.nm||dName(d.sp))}</b><small>nv ${d.lv}${d.mu?` · 🧬 ${d.mu}`:''}</small></div>${par}</div>`};
+ const kids=all.filter(d=>d.mo||d.fa).sort((a,b)=>b.lv-a.lv);
+ const help=`<div class="gthelp"><span><b>①</b> Elige una cría</span><span><b>②</b> Se lee de izquierda a derecha: cría → padres → abuelos</span><span><b>③</b> Toca cualquier dino para ver su árbol</span><span class="lg"><i class="m"></i>Macho <i class="f"></i>Hembra 🧬 Mutaciones</span></div>`;
+ let body;
+ if(kids.length){if(!GN.tree||!by[GN.tree])GN.tree=kids[0].id;
+  const sel=by[GN.tree];
+  body=`<div class="gtpick">${kids.slice(0,40).map(d=>`<button data-gt="${esc(d.id)}" aria-pressed="${d.id===GN.tree}">${dIco(d.sp)}<span><b>${esc(d.nm||dName(d.sp))}</b><small>${esc(dName(d.sp))} · nv ${d.lv}</small></span></button>`).join('')}</div>`
+   +(sel.mo||sel.fa?gTreeH(GN.tree,by):`<div class="gtsolo"><p>${esc(gNm(sel))} no nació en la tribu (se tameó salvaje), así que no tiene padres conocidos.</p>${gTreeH(GN.tree,by).split('<p class="lbl">Sus crías')[1]?'<p class="lbl">Sus crías'+gTreeH(GN.tree,by).split('<p class="lbl">Sus crías')[1]:''}</div>`);
+ }else{
+  const S=(o)=>({id:o.id,sp:'Raptor',nm:o.nm,lv:o.lv,sx:o.sx,st:o.st,mo:o.mo||null,fa:o.fa||null,mu:o.mu||0,baby:!!o.baby}),
+   X={c:S({id:'c',nm:'Garra Jr.',lv:58,sx:'m',st:{hp:31,st:24,ox:0,fo:18,we:22,me:35,sp:0},mo:'m',fa:'f',mu:1,baby:true}),
+   f:S({id:'f',nm:'Garra',lv:152,sx:'m',st:{hp:31,st:24,ox:0,fo:12,we:15,me:28,sp:0},mo:'gm',fa:'gf'}),
+   m:S({id:'m',nm:'Arena',lv:140,sx:'f',st:{hp:20,st:19,ox:0,fo:18,we:22,me:33,sp:0}}),
+   gf:S({id:'gf',nm:'Viejo',lv:120,sx:'m',st:{hp:31,st:10,fo:12,we:9,me:20,sp:0}}),gm:S({id:'gm',nm:'Duna',lv:110,sx:'f',st:{hp:14,st:24,fo:8,we:15,me:28,sp:0}})};
+  body=`<div class="gnempty sm"><span>🥚</span><b>Aún no hay crías</b><p>${DN.doc===undefined?'Cargando vuestros dinos…':'Cuando nazca la primera cría, saldrá aquí. Mientras, así se verá:'}</p></div><div class="gtdemo"><span class="gtdl">Ejemplo</span>${gTreeH('c',X,1)}</div>`}
  const muts=all.filter(d=>d.mu).sort((a,b)=>b.mu-a.mu);
- return(kids.length?`<div class="gntree">${kids.sort((a,b)=>b.lv-a.lv).slice(0,12).map(d=>`<div class="gntr">${node(d.id,0)}</div>`).join('')}</div>`
-  :`<div class="gnempty"><span>🥚</span><b>Aún no hay crías</b><p>Cuando nazca la primera cría de dos dinos vuestros, aquí saldrá su árbol: padres, abuelos y mutaciones.</p></div>`)
-  +(muts.length?`<p class="lbl">Mutaciones</p><div class="gnmut">${muts.map(d=>`<span>${dIco(d.sp)}${esc(gNm(d))}<b>🧬 ${d.mu}</b></span>`).join('')}</div>`:'');
+ return help+body+(muts.length?`<p class="lbl">Mutaciones</p><div class="gnmut">${muts.map(d=>`<span>${dIco(d.sp)}${esc(gNm(d))}<b>🧬 ${d.mu}</b></span>`).join('')}</div>`:'');
 }
 function genetica(){const T=$('tab-genetica');
  if(!T.dataset.ok){T.dataset.ok=1;
@@ -2954,6 +3025,7 @@ function genetica(){const T=$('tab-genetica');
   $('gnsel').addEventListener('change',e=>{GN.sp=e.target.value;gSave();genetica()});
   T.addEventListener('input',e=>{const i=e.target.closest('[data-gk]');if(!i)return;GN.pts[i.dataset.gk]=Math.max(0,Math.min(255,parseInt(i.value)||0));gSave();$('gnout').innerHTML=gCalc()});
   T.addEventListener('click',e=>{const b=e.target.closest('[data-gd]');if(b){const [k,d]=b.dataset.gd.split('|');GN.pts[k]=Math.max(0,Math.min(255,(+GN.pts[k]||0)+ +d));gSave();sfx('click');genetica();return}
+   const gt=e.target.closest('[data-gt]');if(gt){GN.tree=gt.dataset.gt;sfx('click');$('gntree').innerHTML=gTree();return}
    if(e.target.closest('#gnclr')){for(const [k] of GST)GN.pts[k]=0;gSave();genetica()}});
  }
  T.querySelectorAll('[data-gs]').forEach(b=>b.setAttribute('aria-selected',b.dataset.gs===GN.sub));
