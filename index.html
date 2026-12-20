@@ -757,7 +757,7 @@ body.lite #world .bgi.on{animation:none}
 .rtier .rst i{width:14px;height:14px;flex:none;background:rgba(255,255,255,.15)}.rtier .rst i.on{background:#ffb347}
 .rlist .rrow{animation-delay:calc(var(--i,0)*30ms + .1s)}
 .rrow.fist{border-style:dashed}.rrow.fist .dq{font-size:26px}
-.rrow.no{opacity:.6}.rrow.no .rn{color:#ff6b6b}
+.rrow.rno{opacity:.6}.rrow.rno .rn{color:#ff6b6b}
 .rwhere{margin:0 0 6px}.rwhere h3{font:700 24px/1 Teko,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--cy);margin:16px 0 8px}
 .rspots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px}
 .rspots button{display:grid;grid-template-columns:36px 1fr;align-items:center;gap:4px 10px;text-align:start;padding:10px 14px 10px 10px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(180deg,rgba(28,40,44,.85),rgba(12,16,18,.9));color:var(--ink);cursor:pointer;transition:border-color .2s,box-shadow .2s,transform .2s;animation:rise2 .45s cubic-bezier(.2,1.3,.4,1) both;animation-delay:calc(var(--i,0)*50ms + .1s)}
@@ -1023,7 +1023,7 @@ body.lite #world .bgi.on{animation:none}
 .gnv{padding:14px 16px;border-radius:12px;border:1px solid var(--line);animation:rise2 .4s ease both}
 .gnv b{display:block;font:700 32px/1 Teko,sans-serif;text-transform:uppercase}.gnv small{color:var(--soft)}
 .gnv.yes{border-color:#7cb342;background:linear-gradient(90deg,rgba(124,179,66,.25),transparent)}.gnv.yes b{color:#9ccc65}
-.gnv.no{border-color:#e53935;background:linear-gradient(90deg,rgba(229,57,53,.2),transparent)}.gnv.no b{color:#ff8a80}
+.gnv.nob{border-color:#e53935;background:linear-gradient(90deg,rgba(229,57,53,.2),transparent)}.gnv.nob b{color:#ff8a80}
 .gnv.mid{border-color:#fdd835;background:linear-gradient(90deg,rgba(253,216,53,.15),transparent)}.gnv.mid b{color:#ffe082}
 .gnbars{display:grid;gap:8px}
 .gnb{display:grid;grid-template-columns:110px 1fr 70px 76px;gap:10px;align-items:center;font-size:13px}
@@ -2758,7 +2758,7 @@ function recol(){const T=$('tab-recol');
  const TIER={5:'Lo mejor',4:'Muy bueno',3:'Bien',2:'Flojo',1:'Último recurso'};let k=0;
  $('rlist').innerHTML=[5,4,3,2,1].map(s=>{const g=L.filter(x=>x[1]===s);if(!g.length)return'';
   return `<div class="rtier" style="--i:${k++}"><span>${stars(s)}</span><b>${TIER[s]}</b><i></i></div>`+g.map(([g])=>{const x=gInfo(g),own=!x.tool&&have.has(x.k),fist=g==='Hands';
-   return `<div class="rrow${s===5?' top':''}${fist?' fist':''}" style="--i:${k++}"><span class="rn">${L.findIndex(y=>y[0]===g)+1}</span><span class="dav">${x.ic}</span><span class="rnm"><b>${esc(x.n)}</b><small>${(RNOTE[gk]||{})[g]||(fist?'Sin nada en la mano':x.tool?'Herramienta o arma':'Dino · salvaje en Scorched')}</small></span><span>${own?'<span class="rown">¡Lo tenéis!</span>':''}</span><span class="rbar"><i style="width:${s*20}%"></i></span>${stars(s)}</div>`}).join('')}).join('')+(L.some(x=>x[0]==='Hands')?'':`<div class="rrow fist no" style="--i:${k}"><span class="rn">✕</span><span class="dav"><span class="dq">✋</span></span><span class="rnm"><b>A puños</b><small>No aparece en la wiki como forma de sacarlo</small></span><span></span><span class="rbar"></span><span class="rst"></span></div>`);
+   return `<div class="rrow${s===5?' top':''}${fist?' fist':''}" style="--i:${k++}"><span class="rn">${L.findIndex(y=>y[0]===g)+1}</span><span class="dav">${x.ic}</span><span class="rnm"><b>${esc(x.n)}</b><small>${(RNOTE[gk]||{})[g]||(fist?'Sin nada en la mano':x.tool?'Herramienta o arma':'Dino · salvaje en Scorched')}</small></span><span>${own?'<span class="rown">¡Lo tenéis!</span>':''}</span><span class="rbar"><i style="width:${s*20}%"></i></span>${stars(s)}</div>`}).join('')}).join('')+(L.some(x=>x[0]==='Hands')?'':`<div class="rrow fist rno" style="--i:${k}"><span class="rn">✕</span><span class="dav"><span class="dq">✋</span></span><span class="rnm"><b>A puños</b><small>No aparece en la wiki como forma de sacarlo</small></span><span></span><span class="rbar"></span><span class="rst"></span></div>`);
 }
 /* ---------- cultivos: quién caga mejor y cómo sacar fertilizante (wiki, Scorched) ---------- */
 const FZ=[
@@ -3058,7 +3058,7 @@ function gCalc(){const sp=GN.sp,p=GN.pts,lvl=1+GST.reduce((s,[k])=>s+(+p[k]||0),
  const mine=gRaw().filter(d=>d.sp===sp),best={};for(const [k] of GST)best[k]=Math.max(0,...mine.map(d=>+d.st[k]||0));
  const rate=v=>v>=Math.max(30,exp*1.5)?['top','🔥 Muy alto']:v>=exp*1.2?['hi','Alto']:v<exp*.6?['lo','Bajo']:['mid','Normal'];
  const tops=GST.filter(([k])=>GKEY[k]&&rate(+p[k]||0)[0]==='top'),beats=GST.filter(([k])=>mine.length&&(+p[k]||0)>best[k]&&GKEY[k]);
- let v,vc;if(lvl<=1){v='Mete los puntos del dino salvaje';vc='mid'}else if(tops.length>=2||lvl>=130){v='¡Sí! Támealo';vc='yes'}else if(tops.length===1||beats.length){v='Vale la pena para criar';vc='mid'}else{v='No vale la pena: busca otro';vc='no'}
+ let v,vc;if(lvl<=1){v='Mete los puntos del dino salvaje';vc='mid'}else if(tops.length>=2||lvl>=130){v='¡Sí! Támealo';vc='yes'}else if(tops.length===1||beats.length){v='Vale la pena para criar';vc='mid'}else{v='No vale la pena: busca otro';vc='nob'}
  return`<div class="gnres"><div class="gnv ${vc}"><b>${v}</b><small>Nivel ${lvl}${tops.length?' · destaca en '+tops.map(t=>t[1]).join(', '):''}${beats.length?' · mejor que tus '+esc(dName(sp))+' en '+beats.map(t=>t[1].toLowerCase()).join(', '):''}</small></div>
   <div class="gnbars">${GST.map(([k,n,ic])=>{const pt=+p[k]||0,[c,t]=k==='sp'&&!GEN[sp][11]?['mid','']:rate(pt);return`<div class="gnb ${c}"><span>${ic} ${n}</span><div><i style="width:${Math.min(100,pt/50*100)}%"></i>${mine.length&&best[k]?`<u style="left:${Math.min(100,best[k]/50*100)}%" title="Tu mejor: ${best[k]}"></u>`:''}</div><b>${gFmt(k,gVal(sp,k,pt))}</b><small>${t}</small></div>`}).join('')}</div>
   ${mine.length?'<p class="dnote">La rayita blanca es tu mejor '+esc(dName(sp))+' en ese stat.</p>':''}</div>`}
